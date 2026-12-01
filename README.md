@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MusicInsight AI: predicción de popularidad de canciones (Spotify Tracks)
 
 Evaluación Final Transversal, MLY1101 Machine Learning, Caso C.
@@ -263,3 +264,6 @@ Seleccionar el kernel del entorno instalado, reiniciarlo y ejecutar todas las ce
 El repositorio Git conserva las revisiones del proyecto. El notebook de Colab reúne el código, las figuras y las salidas que el equipo usa como referencia para el informe Markdown y la presentación. La mejora sugerida por el profesor se puede seguir desde la sección 3 del notebook hasta la diapositiva 4.
 
 Para ensayar la defensa individual, consultar [la guía de 10 minutos](presentacion/Guia_defensa.md).
+=======
+# Machine-learning-examen
+>>>>>>> origin/main
