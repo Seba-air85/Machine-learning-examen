@@ -1,0 +1,4 @@
+Configuración de entrada,PR_AUC,PR_AUC_sd
+"14 variables de audio, géneros 0/1",0.6124331856796692,0.01975137860561563
+"audio seleccionado dentro de cada pliegue, géneros 0/1",0.6123619728446097,0.015462254890311694
+"14 variables de audio, géneros con PCA (90 %)",0.6368279576220346,0.025235681667781975
